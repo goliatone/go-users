@@ -3,11 +3,11 @@ module github.com/goliatone/go-users
 go 1.26.0
 
 require (
-	github.com/goliatone/go-auth v0.45.6
+	github.com/goliatone/go-auth v0.45.7
 	github.com/goliatone/go-command v0.24.3
-	github.com/goliatone/go-crud v0.27.0
+	github.com/goliatone/go-crud v0.27.1
 	github.com/goliatone/go-errors v0.12.0
-	github.com/goliatone/go-export v0.11.1
+	github.com/goliatone/go-export v0.11.2
 	github.com/goliatone/go-featuregate v0.6.1
 	github.com/goliatone/go-i18n v0.5.0
 	github.com/goliatone/go-masker v0.2.0
@@ -15,7 +15,7 @@ require (
 	github.com/goliatone/go-persistence-bun v0.17.1
 	github.com/goliatone/go-repository-bun v0.16.2
 	github.com/goliatone/go-repository-cache v0.7.3
-	github.com/goliatone/go-router v0.63.2
+	github.com/goliatone/go-router v0.63.3
 	github.com/goliatone/go-urlkit v0.7.0
 	github.com/google/uuid v1.6.0
 	github.com/lib/pq v1.10.9
