@@ -1,5 +1,16 @@
 # Changelog
 
+# [0.28.0](https://github.com/goliatone/go-users/compare/v0.27.6...v0.28.0) - (2026-12-26)
+
+## <!-- 3 -->📚 Documentation
+
+- Update changelog for v0.27.6 ([ee23756](https://github.com/goliatone/go-users/commit/ee23756f85cdbb54cbe538857499ffe17c6f6976))  - (goliatone)
+
+## <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Align Bun dependencies and publish release refs atomically ([a83baf2](https://github.com/goliatone/go-users/commit/a83baf22771292b4455f473efa9311848953e2e8))  - (goliatone)
+- Update deps ([b32c8ec](https://github.com/goliatone/go-users/commit/b32c8ec065f02d9d874015e1504d1559c192f4ba))  - (goliatone)
+
 # [0.27.6](https://github.com/goliatone/go-users/compare/v0.27.5...v0.27.6) - (2026-10-29)
 
 ## <!-- 1 -->🐛 Bug Fixes
